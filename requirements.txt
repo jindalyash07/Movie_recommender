@@ -1,0 +1,8 @@
+langchain
+langchain-community
+python-dotenv
+gradio
+pandas
+sentence-transformers
+requests
+chroma
